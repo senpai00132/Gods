@@ -1,1 +1,1 @@
-worker: python leaderxsenpai .py
+worker: python leaderxsenpai 1-.py
